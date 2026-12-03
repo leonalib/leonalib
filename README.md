@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Aisha 👋
 
-<!--
-**leonalib/leonalib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd-year Software Engineering student at Astana IT University.
+I build Telegram bots and I'm co-building a bot constructor SaaS for clothing stores.
 
-Here are some ideas to get you started:
+## Tech
+Java · Python · JavaScript · React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [cakehelper-bot](https://github.com/leonalib/cakehelper-bot): Telegram bot (Python)
+- [cakehelper-web](https://github.com/leonalib/cakehelper-web): web app (JavaScript)
+- [UniversityManagementSystem](https://github.com/leonalib/UniversityManagementSystem): Java project
+
+## Contact
+ayrkinbek@gmail.com
